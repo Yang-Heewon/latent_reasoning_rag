@@ -1,0 +1,22 @@
+name: latent-kgqa
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - tqdm
+  - pytorch
+  - pytorch-cuda=12.1
+  - pip:
+      - transformers
+      - sentence-transformers
+      - datasets
+      - sentencepiece
+      - einops
+      - pydantic
+      - gdown
+      - wandb
