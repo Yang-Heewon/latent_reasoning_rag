@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.DS_Store
+
+.env
+.venv/
+venv/
+env/
+
+# Raw datasets / generated embeddings are built locally by scripts/prepare_kgqa_data.py
+data/*
+!data/.gitkeep
+
+logs/*
+!logs/.gitkeep
+
+wandb/
+
+# Training-time checkpoints / processed shards / cached query embeddings.
+# The single bundled checkpoint under paper/checkpoints/ is tracked separately.
+trm_agent/ckpt/*
+!trm_agent/ckpt/.gitkeep
+
+trm_agent/emb/*
+!trm_agent/emb/.gitkeep
+
+trm_agent/processed/*
+!trm_agent/processed/.gitkeep
+
+paper/results/
+
+*.log
+*.tmp
+*.zip
